@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Mobile PvP Pro",
+    "author": "Mobile Client Team",
+    "description": "Fast response layout optimized for PvP and quick hotbar switching.",
+    "file": "pvp_pro.json"
+  },
+  {
+    "name": "Bedrock Touch Style",
+    "author": "Mobile Client Team",
+    "description": "Clean and simple touch layout inspired by Minecraft Bedrock.",
+    "file": "bedrock_style.json"
+  }
+]
